@@ -1,0 +1,25 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Datasets and runtime checkpoints / large arrays (never commit to Git)
+data/
+outputs/
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.zip
+*.tar.gz
+
+# OS / IDE metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.tmp

@@ -1,0 +1,6 @@
+# Core runtime tested on Python 3.9 - 3.11 (CUDA 11.8 / 12.x)
+torch>=2.1.0
+numpy>=1.24.0,<2.0.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+einops>=0.7.0
