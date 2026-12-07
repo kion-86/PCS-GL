@@ -1,0 +1,79 @@
+{
+  "synthesis_batch_size": 8,
+  "synthesis_seed": 81723,
+  "diffusion_checkout": "external/Diffusion-TS",
+  "einops_version": "0.8.1",
+  "PCS-GA": {
+    "seeds": {
+      "ST-EVCDP": [
+        2023,
+        2021,
+        2022
+      ],
+      "UrbanEV": [
+        2020
+      ]
+    },
+    "batch_size": {
+      "ST-EVCDP": 16,
+      "UrbanEV": 8
+    },
+    "epochs": 100,
+    "checkpoint_interval_epochs": 2,
+    "model_options": {
+      "hidden_dim": 64,
+      "noise_dim": 32,
+      "embed_dim": 16,
+      "latent_dim": 32,
+      "graph_topk": 20,
+      "lambda_phy": 0.7,
+      "lambda_func": 0.3,
+      "n_critic": 5,
+      "lr_g": 0.0001,
+      "lr_d": 0.0001,
+      "lr_ge": 0.0001,
+      "lambda_gp": 10,
+      "contrast_temp": 0.2,
+      "loss_weights": {
+        "local_adv": 0.5,
+        "sc": 0.3,
+        "stat": 1,
+        "vol": 3,
+        "diff": 3,
+        "freq": 1,
+        "range": 0.5,
+        "regime": 0.5,
+        "graph_smooth": 0.1,
+        "graph_latent": 1.5,
+        "graph_contrast": 0.3,
+        "gae": 2
+      }
+    }
+  },
+  "Diffusion-TS (adapted)": {
+    "seeds": {
+      "ST-EVCDP": [
+        2023
+      ],
+      "UrbanEV": [
+        2020
+      ]
+    },
+    "batch_size": {
+      "ST-EVCDP": 64,
+      "UrbanEV": 64
+    },
+    "epochs": 100,
+    "checkpoint_interval_epochs": 10,
+    "model_options": {
+      "upstream_commit": "566307e6cf2d8095e58de4c6e3a6ae965b69b5b5",
+      "hidden_dim": 128,
+      "encoder_layers": 3,
+      "decoder_layers": 2,
+      "training_diffusion_steps": 500,
+      "sampling_steps": 16,
+      "lr": 0.0001,
+      "weight_decay": 0.01
+    }
+  }
+}

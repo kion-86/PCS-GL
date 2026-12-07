@@ -1,0 +1,36 @@
+{
+  "ST-EVCDP": {
+    "num_nodes": 247,
+    "total_steps": 8640,
+    "split_70_10_20": [
+      0,
+      6048,
+      6912,
+      8640
+    ],
+    "step_interval": "5 min (30 days)",
+    "files": {
+      "demand.npy": "2ad3122c75ba09500fa7303b83fce6dcb285c79ce9afff2ece07620c574efbd5",
+      "price.csv": "cd54a2faca07931d272b3e6bb8b096680d5d45b5ef6bf43d3f85c00585e5bff6",
+      "adj.csv": "68cace5692dadc4b6d962451949b80495afcf8d28326b265a179cbbc32ef5185",
+      "adj_poi.csv": "832b160f6e993b65607abc10ff7601da143269d3375f561d8b970a460303037a"
+    }
+  },
+  "UrbanEV": {
+    "num_nodes": 275,
+    "total_steps": 4344,
+    "split_70_10_20": [
+      0,
+      3040,
+      3475,
+      4344
+    ],
+    "step_interval": "1 hour (6 months)",
+    "files": {
+      "demand.npy": "aeccfb78d44194a917553462f6f27cfb3b24676e4ed3d51c618592f91778a2f4",
+      "price.csv": "3817f04b21263427274e8eff35440ee2eb487445c4cd9eaf00acc8b0df66201d",
+      "adj.csv": "55791780500141bb7183b50b4ac118b703e2fff19bf83832445bffab5d60069d",
+      "adj_poi.csv": "db4b02b699de28b98ac0445a2b1503a14636198b9dad81c59e32a861adf5c677"
+    }
+  }
+}
